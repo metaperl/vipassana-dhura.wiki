@@ -1,4 +1,4 @@
-Welcome to the vipassana-dhura wiki! Here is where I add things that are relevant to, but were not a part of [The Vipassana Dhura website](https://metaperl.github.io/vipassana-dhura/) founded by Cynthia Thatcher and Webmastered by Bill Flanagan.
+Welcome to the vipassana-dhura wiki! Here is where I add things that are relevant to, but were not a part of [The Vipassana Dhura website](https://metaperl.github.io/vipassana-dhura/) founded by Cynthia Thatcher and Webmastered by Bill Flanagan. [Bill resurrected vipassana-dhura.org recently and has made it mobile-friendly.](https://vipassana-dhamma.com/).
 
 # My name is Terrence Brannon. How to contact me:
 - reddit - https://www.reddit.com/user/metaperl/
